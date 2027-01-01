@@ -1,0 +1,50 @@
+name: Исправление или уточнение
+description: Сообщить об ошибке или новом подтверждённом наблюдении в документации
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Не прикладывайте APK, декомпилированный код, токены, ключи, аудио,
+        обложки, тексты песен и данные аккаунта. Для непроверенных утверждений
+        явно пишите «не подтверждено».
+  - type: input
+    id: page
+    attributes:
+      label: Страница или раздел
+      placeholder: "docs/audio-delivery.md#7-незавершённая-часть-gcm-теги-и-aad"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Тип изменения
+      options:
+        - Ошибка в описании
+        - Новое подтверждённое наблюдение
+        - Уточнение формулировки
+        - Синтетический тестовый вектор
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Что нужно исправить и почему
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Чем подтверждается
+      description: Ссылка на код, тест, HTTP-обмен без персональных данных или синтетический пример.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверки
+      options:
+        - label: В сообщении нет APK, кода из декомпиляции, токенов и персональных данных.
+          required: true
+        - label: Я понимаю, что это неофициальное исследование, не связанное с Lane.
+          required: true

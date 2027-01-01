@@ -1,0 +1,47 @@
+# APK and extracted material must never be committed
+*.apk
+*.apks
+*.xapk
+*.dex
+*.so
+*.smali
+apk/
+apktool/
+jadx/
+ghidra/
+ghidra_project/
+tools/
+*.dll
+*.exe
+
+# Local credentials and sessions
+session*.json
+device*.json
+playback-key*.json
+auth_pending*.json
+*token*.json
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+.private/
+
+# Media that belongs to the service
+audio/
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.wav
+*.opus
+
+# Build / runtime junk
+node_modules/
+dist/
+coverage/
+__pycache__/
+*.pyc
+*.log
+.tmp/

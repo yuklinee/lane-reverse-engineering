@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Telegram автора: @SybilOfFallenGrace
+    url: https://t.me/SybilOfFallenGrace
+    about: Вопросы, идеи и предложения. GitHub проверяется редко; не отправляйте сюда токены и пароли.
+  - name: Windows-порт и его ошибки
+    url: https://github.com/yuklinee/lane-desktop/issues
+    about: Проблемы самого приложения Lane Desktop, установщика и UI.
+  - name: Приватно сообщить о секрете
+    url: https://github.com/yuklinee/lane-reverse-engineering/security/advisories/new
+    about: Если в документации обнаружен действующий токен, ключ или персональные данные.
