@@ -12,7 +12,7 @@
   `4F4B2569117934DB5970807F663F4278779D4DC7CEF550658511B58817CCDEEE`.
   Файл и результаты декомпиляции в репозитории отсутствуют.
 - Референсная реализация: Windows-клиент
-  [Lane Desktop](https://github.com/yuklinee/lane-desktop) 0.4.0 на Electron 45.
+[Lane Desktop](https://github.com/yuklinee/lane-desktop) 0.4.1 на Electron 45.
 
 Название, Android-приложение, API и контент Lane принадлежат их правообладателям.
 Проект не связан с Lane и не обходит оплату или ограничения доступа.

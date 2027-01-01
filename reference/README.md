@@ -14,7 +14,7 @@
 | [`pc/test/audio.test.js`](https://github.com/yuklinee/lane-desktop/blob/main/pc/test/audio.test.js) | Синтетические MP3/M4A/Ogg, KDF и проверка хвоста |
 | [`pc/test/service.test.js`](https://github.com/yuklinee/lane-desktop/blob/main/pc/test/service.test.js) | Разбор delivery, allowlist медиа-хостов, фильтрация профиля, нормализация текстов |
 
-Эти ссылки ведут в `main`; для стабильной версии используйте тег `v0.4.0`.
+Эти ссылки ведут в `main`; для стабильной версии используйте тег `v0.4.1`.
 Код на JavaScript рассчитан на чтение как эталон: перенос на Rust, C#, Kotlin,
 Swift или Python требует собственной проверки на контрольных векторах.
 

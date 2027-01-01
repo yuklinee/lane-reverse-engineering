@@ -110,7 +110,7 @@ red-ответ → открытый JSON
 
 Ориентир для Windows-порта:
 
-- юнит-тесты `node --test test/bnit.test.js test/service.test.js test/audio.test.js` — 20/20;
+- юнит-тесты `node --test test/bnit.test.js test/service.test.js test/audio.test.js` — 22/22;
 - сборка портативного приложения и установщика NSIS;
 - тихая установка во временную папку, запуск установленного exe, совпадение
   `app.asar`, создание ярлыков;
